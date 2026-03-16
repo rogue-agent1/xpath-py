@@ -42,4 +42,4 @@ def demo():
     print(f"//p: {XPath.query(root, 'body/div/p')}")
     print(f"div[@class=main]/p: {XPath.query(root, 'body/div[@class=main]/p')}")
     print(f"Count p: {len(XPath.query(root, 'body/div/p'))}")
-if __name__ == "__main__": demo()\n
+if __name__ == "__main__": demo()
