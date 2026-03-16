@@ -1,0 +1,1 @@
+# xpath-py\nXPath Engine - simplified XPath queries on tree structures\n\nZero-dependency Python CLI tool.\n\n## Usage\n```bash\npython3 xpath.py\n```\n
